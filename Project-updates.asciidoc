@@ -1,0 +1,3 @@
+As a PHP update is required and all contributors have left Konstanz, Konstanz University are no longer providing access to the database.
+
+Negotiations have begun to re-host the database in Mainz or Paris or as part of a decentralised research infrastructure.
